@@ -1,0 +1,60 @@
+@use 'sass:map';
+
+$colors: (
+  ink: #050505,
+  coal: #101010,
+  graphite: #1b1b1b,
+  steel: #777a7d,
+  fog: #b8b8b3,
+  mineral: #f1f1ed,
+  white: #ffffff,
+  danger: #d85c4a,
+  success: #9dc7a4
+);
+
+@function color($name) {
+  @return map.get($colors, $name);
+}
+
+$font-display: 'Arial Narrow', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$font-body: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+$space: (
+  1: .25rem,
+  2: .5rem,
+  3: .75rem,
+  4: 1rem,
+  5: 1.5rem,
+  6: 2rem,
+  7: 3rem,
+  8: 5rem,
+  9: 8rem
+);
+
+@function space($step) {
+  @return map.get($space, $step);
+}
+
+$breakpoints: (
+  sm: 36rem,
+  md: 48rem,
+  lg: 64rem,
+  xl: 80rem
+);
+
+$ease-out: cubic-bezier(.16, 1, .3, 1);
+$ease-in-out: cubic-bezier(.76, 0, .24, 1);
+$border: 1px solid rgba(color(white), .16);
+$container: 90rem;
+$header-height: 4.75rem;
+$z: (
+  base: 1,
+  header: 50,
+  overlay: 80,
+  modal: 90,
+  cursor: 120
+);
+
+@function layer($name) {
+  @return map.get($z, $name);
+}

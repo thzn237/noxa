@@ -1,0 +1,52 @@
+@use 'sass:map';
+@use 'tokens' as *;
+
+@mixin mq($size) {
+  @media (min-width: map.get($breakpoints, $size)) {
+    @content;
+  }
+}
+
+@mixin fluid-type($min, $max) {
+  font-size: clamp(#{$min}, calc(#{$min} + (#{$max} - #{$min}) * ((100vw - 20rem) / 70)), #{$max});
+}
+
+@mixin container {
+  width: min(100% - 2rem, #{$container});
+  margin-inline: auto;
+
+  @include mq(md) { width: min(100% - 4rem, #{$container}); }
+}
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 2px solid color(white);
+    outline-offset: 4px;
+  }
+}
+
+@mixin glass($opacity: .82) {
+  background: rgba(color(ink), $opacity);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+@mixin line-reveal($delay: 0s) {
+  opacity: 0;
+  transform: translateY(110%);
+  animation: line-in .9s $ease-out $delay forwards;
+}
+
+@mixin hover-lift {
+  transition: transform .55s $ease-out, border-color .3s ease;
+  @media (hover: hover) {
+    &:hover { transform: translateY(-.35rem); }
+  }
+}
+
+%eyebrow {
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}

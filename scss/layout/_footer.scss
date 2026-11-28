@@ -1,0 +1,38 @@
+@use '../abstracts/tokens' as *;
+@use '../abstracts/mixins' as *;
+
+.footer {
+  border-top: $border;
+  background: color(coal);
+
+  &__inner {
+    @include container;
+    padding-block: space(7) space(5);
+  }
+
+  &__top {
+    display: grid;
+    gap: 3rem;
+    padding-bottom: 4rem;
+    @include mq(md) { grid-template-columns: 1.5fr 1fr 1fr; }
+  }
+
+  &__logo { width: min(22rem, 70vw); color: color(white); filter: invert(1); }
+  &__tagline { max-width: 28rem; margin-top: 1.5rem; color: color(fog); }
+  &__column { display: grid; align-content: start; gap: .65rem; }
+  &__title { @extend %eyebrow; margin-bottom: .5rem; color: color(steel); }
+  &__link { width: fit-content; border-bottom: 1px solid transparent; &:hover { border-color: currentColor; } }
+
+  &__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1.25rem;
+    border-top: $border;
+    color: color(steel);
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+  }
+}

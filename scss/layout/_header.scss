@@ -1,0 +1,114 @@
+@use '../abstracts/tokens' as *;
+@use '../abstracts/mixins' as *;
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: layer(header);
+  height: $header-height;
+  border-bottom: $border;
+  transition: background .35s, transform .45s $ease-out;
+
+  &.is-scrolled { @include glass(.78); }
+  &.is-hidden { transform: translateY(-100%); }
+}
+
+.nav {
+  @include container;
+  height: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+
+  &__logo {
+    width: 7.25rem;
+    color: color(white);
+    img { filter: invert(1); }
+    @include focus-ring;
+  }
+
+  &__links {
+    display: none;
+    justify-self: center;
+    align-items: center;
+    gap: 2.2rem;
+    @extend %eyebrow;
+
+    a {
+      position: relative;
+      padding-block: .5rem;
+      &::after {
+        content: '';
+        position: absolute;
+        inset: auto 0 0;
+        height: 1px;
+        background: color(white);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform .35s $ease-out;
+      }
+      &:hover::after, &:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+    }
+
+    @include mq(md) { display: flex; }
+  }
+
+  &__actions { display: flex; align-items: center; gap: .4rem; }
+}
+
+.icon-button {
+  position: relative;
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  @include focus-ring;
+
+  svg { width: 1.3rem; height: 1.3rem; }
+  &--menu { @include mq(md) { display: none; } }
+}
+
+.cart-count {
+  position: absolute;
+  top: .1rem;
+  right: -.05rem;
+  min-width: 1.15rem;
+  height: 1.15rem;
+  display: grid;
+  place-items: center;
+  padding-inline: .2rem;
+  color: color(ink);
+  background: color(white);
+  border-radius: 99px;
+  font-size: .62rem;
+  font-weight: 800;
+}
+
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: calc(layer(header) - 1);
+  display: grid;
+  align-content: center;
+  padding: 7rem 1.5rem 2rem;
+  color: color(ink);
+  background: color(mineral);
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path .7s $ease-in-out;
+
+  &.is-open { clip-path: inset(0); }
+  nav { display: grid; }
+  a {
+    padding-block: .35rem;
+    font-family: $font-display;
+    font-size: clamp(3.25rem, 15vw, 6rem);
+    font-weight: 800;
+    letter-spacing: -.06em;
+    line-height: .95;
+    text-transform: uppercase;
+  }
+}

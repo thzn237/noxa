@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" role="img" aria-labelledby="title desc">
+  <title id="title">NOXA</title>
+  <desc id="desc">Logotipo tipográfico minimalista da NOXA</desc>
+  <g fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M22 116V24l88 92V24"/>
+    <rect x="142" y="24" width="92" height="92" rx="46"/>
+    <path d="M272 24l84 92m0-92l-84 92"/>
+    <path d="M394 116l46-92 46 92M410 84h60"/>
+  </g>
+</svg>

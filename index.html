@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NOXA — streetwear essencial, criado no escuro. Conheça o Drop 01.">
+  <meta name="theme-color" content="#050505">
+  <title>NOXA — Dark by design</title>
+  <link rel="icon" href="assets/mark-n.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="custom-cursor" aria-hidden="true"></div>
+
+  <svg class="sr-only" aria-hidden="true">
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 9V6a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="art-tee" viewBox="0 0 300 360"><path d="M103 38c13 20 81 20 94 0l70 38-35 68-31-15v193H99V129l-31 15-35-68 70-38Z" fill="currentColor" stroke="#777" stroke-width="2"/><path d="M103 38c8 26 86 26 94 0" fill="none" stroke="#777" stroke-width="3"/><text x="150" y="190" fill="#777" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle" letter-spacing="7">NOXA</text></symbol>
+    <symbol id="art-cap" viewBox="0 0 300 250"><path d="M64 145c5-76 40-111 94-111 51 0 85 37 88 111-47 20-131 20-182 0Z" fill="currentColor" stroke="#777" stroke-width="2"/><path d="M64 145c-25 9-39 30-31 47 50 12 112 5 161-25-36 1-85-4-130-22Z" fill="currentColor" stroke="#777" stroke-width="2"/><path d="M158 35v115" stroke="#777" stroke-width="2"/><text x="190" y="109" fill="#777" font-family="Arial" font-weight="700" font-size="20" text-anchor="middle">N</text></symbol>
+    <symbol id="art-fragrance" viewBox="0 0 200 300"><path d="M67 31h66v39H67z" fill="#1b1b1b"/><path d="M53 65h94v29H53z" fill="#303030"/><rect x="33" y="91" width="134" height="177" rx="4" fill="currentColor" stroke="#777" stroke-width="2"/><path d="M48 190h104" stroke="#777"/><text x="100" y="155" fill="#333" font-family="Arial" font-weight="700" font-size="22" text-anchor="middle" letter-spacing="4">NOXA</text><text x="100" y="214" fill="#555" font-family="Arial" font-size="9" text-anchor="middle" letter-spacing="2">Nº 01 / 30ML</text></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__logo" href="#inicio" aria-label="NOXA — início"><img src="assets/logo-noxa.svg" alt="NOXA" width="116" height="29"></a>
+      <div class="nav__links">
+        <a href="#drop">Drop 01</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="nav__actions">
+        <button class="icon-button" id="cartOpen" type="button" aria-label="Abrir carrinho">
+          <svg aria-hidden="true"><use href="#icon-bag"></use></svg><span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-button icon-button--menu" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <svg aria-hidden="true"><use href="#icon-menu"></use></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Navegação mobile">
+      <a href="#drop">Drop 01</a><a href="#manifesto">Manifesto</a><a href="#contato">Contato</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="inicio">
+      <svg class="hero-object" aria-hidden="true"><use href="#art-fragrance"></use></svg>
+      <div class="hero__inner">
+        <p class="hero__eyebrow">NOXA® / São Paulo / Drop 01</p>
+        <h1 class="hero__title"><span class="hero__line"><span>Nascido</span></span><span class="hero__line"><span>no escuro.</span></span></h1>
+        <div class="hero__bottom">
+          <p class="hero__copy">Essenciais monocromáticos para quem não precisa chamar atenção para ser notado. Silhuetas precisas. Matéria. Presença.</p>
+          <a class="button hero__cta" href="#drop"><span>Explorar Drop 01</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        </div>
+      </div>
+      <span class="hero__index">001 — 2026</span>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span class="ticker__item">Dark by design</span><span class="ticker__item">Drop 01</span><span class="ticker__item">São Paulo</span><span class="ticker__item">Essentials only</span><span class="ticker__item">Dark by design</span><span class="ticker__item">Drop 01</span><span class="ticker__item">São Paulo</span><span class="ticker__item">Essentials only</span>
+      </div>
+    </div>
+
+    <section class="section" id="drop" aria-labelledby="drop-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Coleção inaugural / 01—04</p><h2 class="section-head__title" id="drop-title">Drop 01</h2></div>
+          <p class="section-head__copy">Uma cápsula reduzida ao essencial. Peças de peso, linhas limpas e uma fragrância criada para permanecer depois da presença.</p>
+        </div>
+        <div class="filters reveal" role="group" aria-label="Filtrar produtos">
+          <button class="filter is-active" type="button" data-filter="all">Todos</button>
+          <button class="filter" type="button" data-filter="vestuario">Vestuário</button>
+          <button class="filter" type="button" data-filter="acessorios">Acessórios</button>
+          <button class="filter" type="button" data-filter="fragrancias">Fragrâncias</button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="manifesto section" id="manifesto" aria-labelledby="manifesto-title">
+      <span class="manifesto__number" aria-hidden="true">N</span>
+      <div class="manifesto__grid">
+        <p class="manifesto__aside reveal">Manifesto / NOXA®</p>
+        <div>
+          <h2 class="manifesto__statement reveal" id="manifesto-title">Menos ruído.<br><span>Mais presença.</span><br>Sem permissão.</h2>
+          <div class="manifesto__footer reveal"><p>NOXA nasce do contraste: entre sombra e forma, silêncio e impacto, precisão e instinto.</p><p>Não seguimos temporadas. Criamos objetos essenciais para existir além delas.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Princípios da NOXA">
+      <div class="values">
+        <article class="value reveal"><span class="value__index">01 / Forma</span><h3 class="value__title">Silhueta</h3><p class="value__copy">Proporções oversized, volumes controlados e acabamento que valoriza o movimento.</p></article>
+        <article class="value reveal"><span class="value__index">02 / Matéria</span><h3 class="value__title">Textura</h3><p class="value__copy">Tecidos encorpados, superfícies táteis e uma paleta que vive entre preto, cinza e branco.</p></article>
+        <article class="value reveal"><span class="value__index">03 / Ritmo</span><h3 class="value__title">Essência</h3><p class="value__copy">Drops pequenos e intencionais. Nada entra apenas para ocupar espaço.</p></article>
+      </div>
+    </section>
+
+    <section class="newsletter reveal" id="contato" aria-labelledby="newsletter-title">
+      <div><p class="eyebrow">Acesso antecipado</p><h2 class="newsletter__title" id="newsletter-title">Entre antes.</h2><p class="newsletter__copy">Receba acesso ao lançamento, reposições e histórias do processo. Sem ruído.</p></div>
+      <form class="newsletter__form" id="newsletterForm"><label class="sr-only" for="newsletterEmail">Seu e-mail</label><input class="newsletter__input" id="newsletterEmail" type="email" placeholder="SEU@EMAIL.COM" required><button class="newsletter__submit" type="submit" aria-label="Cadastrar e-mail"><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button></form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div><img class="footer__logo" src="assets/logo-noxa.svg" alt="NOXA"><p class="footer__tagline">Streetwear essencial. Criado no escuro, desenhado para permanecer.</p></div>
+        <div class="footer__column"><span class="footer__title">Navegue</span><a class="footer__link" href="#drop">Drop 01</a><a class="footer__link" href="#manifesto">Manifesto</a><button class="text-link" id="footerCart" type="button">Carrinho</button></div>
+        <div class="footer__column"><span class="footer__title">Social</span><span class="footer__link">Instagram — em breve</span><span class="footer__link">TikTok — em breve</span><span class="footer__link">Contato — a definir</span></div>
+      </div>
+      <div class="footer__bottom"><span>© <span id="year"></span> NOXA®</span><span>Dark by design.</span><span>Protótipo conceitual</span></div>
+    </div>
+  </footer>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="drawer__header"><h2 class="drawer__title" id="cartTitle">Seu carrinho (<span id="cartTitleCount">0</span>)</h2><button class="close-button" id="cartClose" type="button" aria-label="Fechar carrinho"><svg aria-hidden="true"><use href="#icon-close"></use></svg></button></div>
+    <div class="drawer__body" id="cartItems"></div>
+    <div class="drawer__footer" id="cartFooter"><div class="summary-line"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div><p class="summary-note">Frete e descontos calculados no checkout.</p><button class="button button--dark button--full" id="checkoutOpen" type="button"><span>Finalizar compra</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button></div>
+  </aside>
+
+  <section class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+    <button class="close-button modal__close" id="productClose" type="button" aria-label="Fechar detalhes"><svg aria-hidden="true"><use href="#icon-close"></use></svg></button>
+    <div class="product-modal"><div class="product-modal__visual" id="modalVisual"></div><div class="product-modal__content"><p class="product-modal__category" id="modalCategory"></p><h2 class="product-modal__title" id="modalProductName"></h2><p class="product-modal__price" id="modalPrice"></p><p class="product-modal__description" id="modalDescription"></p><div class="size-picker" id="sizePicker"></div><button class="button button--dark button--full" id="modalAdd" type="button"><span>Adicionar ao carrinho</span></button></div></div>
+  </section>
+
+  <section class="checkout" id="checkout" aria-hidden="true" aria-label="Checkout demonstrativo">
+    <div class="checkout__bar"><img class="checkout__logo" src="assets/logo-noxa.svg" alt="NOXA"><button class="close-button" id="checkoutClose" type="button" aria-label="Fechar checkout"><svg aria-hidden="true"><use href="#icon-close"></use></svg></button></div>
+    <div class="checkout__layout">
+      <div>
+        <div class="stepper" aria-label="Progresso"><span class="step-dot is-active"></span><span class="step-dot"></span><span class="step-dot"></span></div>
+        <form id="checkoutForm" novalidate>
+          <div class="checkout__step is-active" data-step="1"><p class="eyebrow">Etapa 01 / 03</p><h2 class="checkout__title">Identificação</h2><div class="form-grid">
+            <div class="field"><label for="firstName">Nome</label><input id="firstName" name="firstName" autocomplete="given-name" required><span class="field__error"></span></div>
+            <div class="field"><label for="lastName">Sobrenome</label><input id="lastName" name="lastName" autocomplete="family-name" required><span class="field__error"></span></div>
+            <div class="field field--full"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required><span class="field__error"></span></div>
+            <div class="field field--full"><label for="phone">Telefone</label><input id="phone" name="phone" autocomplete="tel" placeholder="(11) 99999-9999" required><span class="field__error"></span></div>
+          </div></div>
+          <div class="checkout__step" data-step="2"><p class="eyebrow">Etapa 02 / 03</p><h2 class="checkout__title">Entrega</h2><div class="form-grid">
+            <div class="field"><label for="zip">CEP</label><input id="zip" name="zip" inputmode="numeric" maxlength="9" placeholder="00000-000" required><span class="field__error"></span></div>
+            <div class="field"><label for="state">Estado</label><select id="state" name="state" required><option value="">Selecione</option><option>SP</option><option>RJ</option><option>MG</option><option>PR</option><option>SC</option><option>RS</option><option>Outro</option></select><span class="field__error"></span></div>
+            <div class="field field--full"><label for="address">Endereço</label><input id="address" name="address" autocomplete="street-address" required><span class="field__error"></span></div>
+            <div class="field"><label for="number">Número</label><input id="number" name="number" required><span class="field__error"></span></div>
+            <div class="field"><label for="city">Cidade</label><input id="city" name="city" autocomplete="address-level2" required><span class="field__error"></span></div>
+          </div></div>
+          <div class="checkout__step" data-step="3"><p class="eyebrow">Etapa 03 / 03</p><h2 class="checkout__title">Pagamento</h2><div class="form-grid">
+            <label class="payment-option field--full"><input type="radio" name="payment" value="pix" checked><span><strong>PIX</strong><span>Aprovação rápida · 5% de desconto na integração real</span></span></label>
+            <label class="payment-option field--full"><input type="radio" name="payment" value="card"><span><strong>Cartão</strong><span>Dados serão coletados pelo gateway seguro</span></span></label>
+          </div><p class="summary-note">Este é um protótipo: nenhum pagamento ou dado pessoal será enviado.</p></div>
+          <div class="checkout__actions"><button class="text-link" id="checkoutBack" type="button" hidden>Voltar</button><button class="button button--dark" id="checkoutNext" type="button"><span>Continuar</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button></div>
+        </form>
+      </div>
+      <aside class="checkout__summary"><p class="eyebrow">Resumo do pedido</p><div id="checkoutItems"></div><div class="summary-line"><span>Total</span><strong id="checkoutTotal">R$ 0,00</strong></div></aside>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

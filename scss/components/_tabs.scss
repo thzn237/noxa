@@ -1,0 +1,10 @@
+@use '../abstracts/tokens' as *;
+
+.tab-stage { position: relative; min-height: 100vh; isolation: isolate; }
+.tab-panel { position: relative; min-height: 100vh; padding-top: $header-height; overflow: clip; visibility: visible; &.is-leaving { position: fixed; inset: 0; z-index: 2; width: 100%; pointer-events: none; animation: tab-out .52s $ease-in-out forwards; } &.is-entering { z-index: 3; animation: tab-in .82s $ease-out both; } &.is-active [data-animate] { animation: content-in .8s $ease-out both; animation-delay: calc(var(--i, 0) * 70ms + 120ms); } }
+.tab-transition { position: fixed; inset: 0; z-index: layer(transition); pointer-events: none; background: color(mineral); transform: scaleY(0); transform-origin: bottom; &.is-running { animation: curtain .82s $ease-in-out both; } &::after { content: 'NOXA'; position: absolute; inset: 50% auto auto 50%; color: color(ink); font-family: $font-display; font-size: clamp(2rem, 7vw, 5rem); font-weight: 900; letter-spacing: -.06em; transform: translate(-50%, -50%); opacity: 0; animation: transition-mark .82s ease both; animation-play-state: paused; } &.is-running::after { animation-play-state: running; } }
+@keyframes tab-out { to { opacity: 0; transform: translateY(-2rem) scale(.985); filter: blur(8px); } }
+@keyframes tab-in { from { opacity: 0; transform: translateY(3rem); clip-path: inset(12% 0 0); } to { opacity: 1; transform: none; clip-path: inset(0); } }
+@keyframes content-in { from { opacity: 0; transform: translateY(2.25rem); } to { opacity: 1; transform: none; } }
+@keyframes curtain { 0% { transform: scaleY(0); transform-origin: bottom; } 45% { transform: scaleY(1); transform-origin: bottom; } 55% { transform: scaleY(1); transform-origin: top; } 100% { transform: scaleY(0); transform-origin: top; } }
+@keyframes transition-mark { 0%,25%,75%,100% { opacity: 0; } 42%,60% { opacity: 1; } }

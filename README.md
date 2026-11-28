@@ -1,68 +1,36 @@
-# NOXA — Dark by design
+# NOXA — site v2
 
-Primeiro protótipo funcional da identidade digital e da loja NOXA.
+Single-page store com navegação por abas, transições de tela, catálogo, carrinho persistente e checkout demonstrativo.
 
-## Conceito de marca
+## Abrir
 
-- **Essência:** presença sem excesso.
-- **Assinatura:** `DARK BY DESIGN.`
-- **Paleta:** preto profundo, carvão, grafite, cinza aço, branco mineral e branco puro.
-- **Direção:** streetwear premium + minimalismo editorial.
-- **Movimento:** rápido, preciso e discreto — nunca decorativo demais.
+Abra `index.html` diretamente ou sirva a pasta com um servidor local:
 
-## Experiência incluída
+```bash
+python3 -m http.server 8080
+```
 
-- Home responsiva e mobile-first.
-- Navegação fixa, menu mobile e cursor contextual em dispositivos compatíveis.
-- Hero animado, ticker, efeitos de entrada e parallax leve.
-- Catálogo filtrável.
-- Modal de detalhes e seleção de tamanho.
-- Carrinho persistente com `localStorage`.
-- Alteração de quantidade e subtotal em tempo real.
-- Checkout demonstrativo em 3 etapas com validação.
-- Respeito a `prefers-reduced-motion`.
-- SCSS modular com tokens, mixins, funções, placeholders e breakpoints.
-
-## Rodar o projeto
+## Desenvolvimento SCSS
 
 ```bash
 npm install
-npm run build
-npm run serve
-```
-
-Para desenvolver o SCSS com compilação contínua:
-
-```bash
 npm run dev
 ```
 
-## Estrutura
+## Build
 
-```text
-noxa-store/
-├── assets/
-├── css/
-├── js/app.js
-├── scss/
-│   ├── abstracts/
-│   ├── base/
-│   ├── components/
-│   ├── layout/
-│   ├── pages/
-│   └── main.scss
-├── index.html
-└── package.json
+```bash
+npm run build
+npm run check
 ```
 
-## Checkout real
+## Navegação
 
-O fluxo atual é uma demonstração front-end: nenhum pagamento é processado e nenhum dado é enviado. Para produção, conecte um backend seguro e um gateway como Mercado Pago, Stripe ou Shopify. Nunca coloque token secreto no JavaScript do navegador. O ponto de integração está identificado em `js/app.js`, na função `submitOrder()`.
+- As abas usam hash routing (`#inicio`, `#drop`, `#shop`, `#manifesto`, `#contato`).
+- Voltar/avançar do navegador é suportado.
+- O menu possui navegação por teclado com setas, Home e End.
+- As transições respeitam `prefers-reduced-motion`.
 
-## Próximos passos de produção
+## Checkout
 
-1. Substituir os mockups por fotos finais do Drop 01.
-2. Definir SKUs, estoque, tabela de medidas e política de frete.
-3. Integrar backend, cálculo de frete e gateway de pagamento.
-4. Adicionar páginas legais, analytics consentido e SEO completo.
-5. Testar em dispositivos reais e publicar em domínio com HTTPS.
+O checkout é demonstrativo e não envia dados nem processa pagamento. A integração real deve ser feita em backend.

@@ -1,0 +1,21 @@
+@use '../abstracts/tokens' as *;
+@use '../abstracts/mixins' as *;
+
+.section-shell { min-height: calc(100vh - #{$header-height}); padding-block: clamp(4rem, 9vw, 8rem); }
+.hero { min-height: calc(100vh - #{$header-height}); display: grid; align-items: end; padding-block: 3rem; &__grid { @include container; display: grid; gap: 2rem; @include mq(lg) { grid-template-columns: 1.2fr .8fr; align-items: end; } } &__title { max-width: 8ch; span { display: block; } } &__copy { max-width: 31rem; display: grid; gap: 1.35rem; padding-bottom: .7rem; color: color(fog); } &__actions { display: flex; flex-wrap: wrap; gap: .75rem; } &__index { position: absolute; top: calc(#{$header-height} + 1.25rem); right: 1rem; @include eyebrow; color: color(fog); @include mq(md) { right: 2rem; } } &::before { content: ''; position: absolute; inset: $header-height 0 0; z-index: -2; background: radial-gradient(circle at 78% 38%, #2a2a2a 0, #111 26%, #050505 60%); } &::after { content: 'N'; position: absolute; inset: 51% 7vw auto auto; z-index: -1; color: rgba(255,255,255,.035); font-family: $font-display; font-size: min(72vw, 47rem); font-weight: 900; line-height: .6; transform: translateY(-50%); } }
+.marquee { overflow: hidden; border-block: 1px solid rgba(color(white), .16); white-space: nowrap; &__track { width: max-content; display: flex; gap: 2rem; padding-block: .8rem; animation: marquee 24s linear infinite; span { @include eyebrow; &::after { content: '◆'; margin-left: 2rem; } } } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.page-head { display: grid; gap: 1.2rem; margin-bottom: clamp(2.5rem, 6vw, 5rem); @include mq(md) { grid-template-columns: 1fr minmax(16rem, 30rem); align-items: end; } p { color: color(fog); } }
+.drop-grid { display: grid; gap: 1px; background: rgba(color(white), .15); @include mq(md) { grid-template-columns: repeat(12, 1fr); } }
+.drop-card { min-height: 22rem; position: relative; display: grid; align-content: end; padding: 1.5rem; overflow: hidden; background: color(coal); @include mq(md) { grid-column: span 6; &:first-child { grid-column: span 7; min-height: 33rem; } &:nth-child(2) { grid-column: span 5; } } &__number { position: absolute; top: 1rem; right: 1rem; @include eyebrow; color: color(fog); } &__shape { position: absolute; inset: 12% 12% 20%; border: 1px solid rgba(color(white), .22); transform: rotate(-8deg); transition: transform .65s $ease-out, background .65s; } &:hover &__shape { transform: rotate(2deg) scale(1.06); background: rgba(color(white), .04); } p { color: color(fog); max-width: 28rem; } }
+.manifesto { display: grid; gap: 3rem; @include mq(lg) { grid-template-columns: .35fr 1fr; } &__aside { @include eyebrow; color: color(fog); } &__statement { max-width: 13ch; } }
+.values { display: grid; gap: 1px; margin-top: 5rem; background: rgba(color(white), .15); @include mq(md) { grid-template-columns: repeat(3, 1fr); } }
+.value { min-height: 16rem; padding: 1.5rem; background: color(ink); display: grid; align-content: space-between; &__index { @include eyebrow; color: color(fog); } p { color: color(fog); } }
+.contact { display: grid; gap: 3rem; @include mq(lg) { grid-template-columns: 1fr .75fr; align-items: end; } &__copy { display: grid; gap: 1.5rem; p { max-width: 35rem; color: color(fog); } } }
+.newsletter { display: grid; gap: .75rem; padding: 1.25rem; border: 1px solid rgba(color(white), .18); input { min-height: 3.5rem; border: 0; border-bottom: 1px solid rgba(color(white), .35); color: color(white); background: transparent; &:focus { outline: 2px solid color(white); outline-offset: 2px; } } }
+.site-footer { border-top: 1px solid rgba(color(white), .16); padding-block: 2rem; &__grid { @include container; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; color: color(fog); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; } button { padding: 0; border: 0; color: inherit; background: transparent; cursor: pointer; text-transform: inherit; letter-spacing: inherit; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .tab-transition { display: none; }
+}
